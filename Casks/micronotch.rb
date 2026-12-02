@@ -1,15 +1,20 @@
 cask "micronotch" do
-  version "1.1.6.2,1001011"
-  sha256 "f1423b4ba1c893547effcfec917bc84a242c1a6bfd27fe9c7375c32055dec19b"
+  version "1.2.3,1001071"
+  sha256 "035f9f6e8380d83d3972c4ba893ca55d2d3886eb3ec922095221e525b1a2def4"
 
-  url "https://t7bzmkmvovzpbsyw.public.blob.vercel-storage.com/MicroNotch-#{version.csv.first}.dmg"
+  url "https://downloads.micronotch.app/releases/MicroNotch-#{version.csv.first}.dmg"
   name "MicroNotch"
   desc "Utilities and activity controls for the MacBook notch"
   homepage "https://micronotch.app/"
 
   livecheck do
-    url "https://micronotch.app/updates/appcast.xml"
-    strategy :sparkle
+    url "https://micronotch.app/download?format=json"
+    strategy :json do |json|
+      version, build = json.values_at("version", "build")
+      next if version.blank? || build.blank?
+
+      "#{version},#{build}"
+    end
   end
 
   auto_updates true

@@ -16,7 +16,7 @@ brew upgrade --cask --greedy microapps-repo/tap/micronotch
 
 ## Updating the cask
 
-After a new production download is live, take the version, build number, immutable DMG URL and SHA-256 from the [public download manifest](https://micronotch.app/download?format=json). Update `Casks/micronotch.rb` with the version and build as a comma-separated pair: the build distinguishes releases that share a public version number. Confirm the manifest and the [Sparkle feed](https://micronotch.app/updates/appcast.xml) describe the same release.
+After a new production download is live, take the version, build number, immutable DMG URL and SHA-256 from the [public download manifest](https://micronotch.app/download?format=json). Homebrew livecheck reads the same manifest. Update `Casks/micronotch.rb` with the version and build as a comma-separated pair so Homebrew can distinguish releases that share a public version number. Confirm the manifest and the [Sparkle feed](https://micronotch.app/updates/appcast.xml) describe the same release.
 
 Check the local cask file before publishing:
 
