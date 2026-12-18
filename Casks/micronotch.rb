@@ -1,8 +1,8 @@
 cask "micronotch" do
-  version "1.2.4,1001075"
-  sha256 "d129f07bfdac73f1727cdd471746eeb3345ac4a10b35534b446ae1ef7387b6bc"
+  version "2.0.0,1001101"
+  sha256 "8a855cf86e30b04483eb7f930141c0bba4453e95383f8fe8d7df89897d807910"
 
-  url "https://downloads.micronotch.app/releases/MicroNotch-#{version.csv.first}-build#{version.csv.second}.dmg"
+  url "https://downloads.micronotch.app/releases/MicroNotch-#{version.csv.first}.dmg"
   name "MicroNotch"
   desc "Utilities and activity controls for the MacBook notch"
   homepage "https://micronotch.app/"
