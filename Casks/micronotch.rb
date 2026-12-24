@@ -1,6 +1,6 @@
 cask "micronotch" do
-  version "2.0.1,1001102"
-  sha256 "aff1e1c42a56c2952a8857e150c76afe0302eb730fa6a71b1cbf139d9feacacf"
+  version "2.0.2,1001103"
+  sha256 "a76678f28a2fdf62f4726d631fcfa9e43432bfa7ae8e868cee97f27765801eee"
 
   url "https://downloads.micronotch.app/releases/MicroNotch-#{version.csv.first}.dmg"
   name "MicroNotch"
